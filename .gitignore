@@ -1,0 +1,10 @@
+# Archivos compilados y de salida de emu8086
+*.com
+*.exe
+*.obj
+*.bin
+*.lst
+*.map
+
+# Archivos de respaldo
+*.bak
